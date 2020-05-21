@@ -3,6 +3,12 @@
 - Puede ser a largo plazo. La tasa de letalidad actual sólo habla bien del sistema sanitario chileno pero, si este llega a estar sobrepasado, la tasa se dispararía. 
 - Hay algunos cuestionamientos a la forma en que Chile ha atribuido la causal de COVID-19 a cada muerte.
 
+## En las gráficas de cuarentenas, ¿qué significan los colores?
+
+- Verde: Sin cuarentena
+- Amarillo: Cuarentena parcial
+- Rojo: Cuarentena total
+
 ## ¿Puedes hacer un gráfico de X, Y o Z?
 
 Puedes dejar tu sugerencia [aquí](https://twitter.com/covid19statsvid/status/1262950267886198785).
