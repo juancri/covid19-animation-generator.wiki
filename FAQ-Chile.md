@@ -3,6 +3,10 @@
 - Puede ser a largo plazo. La tasa de letalidad actual sólo habla bien del sistema sanitario chileno pero, si este llega a estar sobrepasado, la tasa se dispararía. 
 - Hay algunos cuestionamientos a la forma en que Chile ha atribuido la causal de COVID-19 a cada muerte.
 
+## ¿Por qué no está Ecuador en el gráfico de Sudamérica?
+
+Ecudor está con algunos problemas en sus datos. Hay más información técnica [aquí](https://github.com/CSSEGISandData/COVID-19/issues/2502).
+
 ## En las gráficas de cuarentenas, ¿qué significan los colores?
 
 - Verde: Sin cuarentena
