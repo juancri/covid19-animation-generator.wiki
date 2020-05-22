@@ -7,6 +7,10 @@
 
 Ecudor está con algunos problemas en sus datos. Hay más información técnica [aquí](https://github.com/CSSEGISandData/COVID-19/issues/2502).
 
+## ¿Por qué algunos gráficos no tienen fecha?
+
+Esto permite ver el estado de cada serie (país, región, etc) según la cantidad de contagiados totales, en vez de la fecha (que en realidad es un dato irrelevante para el contagio del virus). Hay una explicación más detallada en [este video de minutephysics](https://www.youtube.com/watch?v=54XLXg4fYsc).
+
 ## En las gráficas de cuarentenas, ¿qué significan los colores?
 
 - Verde: Sin cuarentena
