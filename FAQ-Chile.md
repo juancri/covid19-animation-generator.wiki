@@ -27,7 +27,11 @@ Sí. Puedes [enviarme un DM](https://twitter.com/covid19statsvid).
 
 ## ¿Puedes hacer un gráfico de X, Y o Z?
 
-Puedes dejar tu sugerencia [aquí](https://twitter.com/covid19statsvid/status/1262950267886198785).
+Puedes dejar tu sugerencia [aquí](https://twitter.com/covid19statsvid/status/1262950267886198785). Por favor, asegúrate de que la animación que estás pidiendo no existe aún.
+
+## ¿Por qué las animaciones de comunas no se publican todos los días?
+
+Estas animaciones están basadas en los datos del reporte epidemiológico publicado por el MINSAL dos veces por semana. Generalmente, publico gráficos de comunas durante las 24 horas siguientes a la publicación del informe.
 
 ## ¿Con qué software haces las gráficas?
 
