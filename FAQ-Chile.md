@@ -17,6 +17,14 @@ Esto permite ver el estado de cada serie (país, región, etc) según la cantida
 - Amarillo: Cuarentena parcial
 - Rojo: Cuarentena total
 
+## ¿Puedo usar tu video para X, Y o Z?
+
+Sí
+
+## Soy de un medio, ¿podemos conseguir videos en alta calidad y con ciertos parámetros específicos?
+
+Sí. Puedes [enviarme un DM](https://twitter.com/covid19statsvid).
+
 ## ¿Puedes hacer un gráfico de X, Y o Z?
 
 Puedes dejar tu sugerencia [aquí](https://twitter.com/covid19statsvid/status/1262950267886198785).
