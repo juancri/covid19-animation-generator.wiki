@@ -31,7 +31,7 @@ Sí. Puedes [enviarme un DM](https://twitter.com/covid19statsvid).
 
 ## ¿Puedes hacer un gráfico de X, Y o Z?
 
-Puedes dejar tu sugerencia [aquí](https://twitter.com/covid19statsvid/status/1262950267886198785). Por favor, asegúrate de que la animación que estás pidiendo no existe aún.
+Puedes dejar tu sugerencia [aquí](https://forms.gle/1dBb1crrJPqxjNha7). **Por favor**, asegúrate de que la animación que estás pidiendo no existe aún.
 
 ## ¿Por qué las animaciones de comunas no se publican todos los días?
 
