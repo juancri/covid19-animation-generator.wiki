@@ -17,6 +17,10 @@ Esto permite ver el estado de cada serie (país, región, etc) según la cantida
 - Amarillo: Cuarentena parcial
 - Rojo: Cuarentena total
 
+## ¿Tienes un gráfico de pacientes recuperados?
+
+No. Lamentablemente, esa métrica no es muy confiable ya que en Chile no se realiza un examen PCR de saluda para determinar que un paciente está recuperado.
+
 ## ¿Puedo usar tu video para X, Y o Z?
 
 Sí
