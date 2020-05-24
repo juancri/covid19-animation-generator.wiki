@@ -11,6 +11,10 @@ Ecudor está con algunos problemas en sus datos. Hay más información técnica 
 
 Esto permite ver el estado de cada serie (país, región, etc) según la cantidad de contagiados totales, en vez de la fecha (que en realidad es un dato irrelevante para el contagio del virus). Hay una explicación más detallada en [este video de minutephysics](https://www.youtube.com/watch?v=54XLXg4fYsc).
 
+## ¿Cómo se interpretan los gráficos que no tienen fecha?
+
+Cuando el crecimiento es exponencial, las curvas (líneas) tenderán a irse hacia la identidad (diagonal). Cuando se controla el crecimiento, la curva (línea) tenderá a ir hacia abajo. Puedes ver, por ejemplo, lo que sucede a España e Italia en [esta animación](https://twitter.com/covid19statsvid/status/1264410163844222976).
+
 ## En las gráficas de cuarentenas, ¿qué significan los colores?
 
 - Verde: Sin cuarentena
@@ -21,9 +25,21 @@ Esto permite ver el estado de cada serie (país, región, etc) según la cantida
 
 No. Lamentablemente, esa métrica no es muy confiable ya que en Chile no se realiza un examen PCR de saluda para determinar que un paciente está recuperado.
 
+## ¿En qué redes sociales están los videos?
+
+Puedes verlos en [Twitter](https://twitter.com/covid19statsvid), [Instagram](https://www.instagram.com/covid19statsvideos/) y [Facebook](https://www.facebook.com/covid19statsvideos/).
+
+## ¿Cómo bajo un video?
+
+Con [youtube-dl](https://ytdl-org.github.io/youtube-dl/index.html) o usando [Video Downloader Bot](https://twitter.com/DownloaderBot).
+
 ## ¿Puedo usar tu video para X, Y o Z?
 
-Sí
+Sí. Si eres de un medio, mira las siguientes pregunta.
+
+## Soy de un medio, ¿podemos usar uno de los videos existentes?
+
+Sí. Puedes darme crédito citando la cuenta de [Twitter](https://twitter.com/covid19statsvid) o [Instagram](https://www.instagram.com/covid19statsvideos/). Si me puedes avisar por Twitter, te lo agradecería.
 
 ## Soy de un medio, ¿podemos conseguir videos en alta calidad y con ciertos parámetros específicos?
 
