@@ -21,6 +21,10 @@ Cuando el crecimiento es exponencial, las curvas (líneas) tenderán a irse haci
 - Amarillo: Cuarentena parcial
 - Rojo: Cuarentena total
 
+## ¿Qué significa el sufijo K?
+
+[Mil](https://en.wikipedia.org/wiki/Metric_prefix#List_of_SI_prefixes)
+
 ## ¿Tienes un gráfico de pacientes recuperados?
 
 No. Lamentablemente, esa métrica no es muy confiable ya que en Chile no se realiza un examen PCR de saluda para determinar que un paciente está recuperado.
