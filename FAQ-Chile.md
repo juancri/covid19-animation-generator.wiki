@@ -23,7 +23,7 @@ Cuando el crecimiento es exponencial, las curvas (líneas) tenderán a irse haci
 
 ## ¿Qué significa el sufijo K?
 
-[Mil](https://en.wikipedia.org/wiki/Metric_prefix#List_of_SI_prefixes)
+[Mil](https://es.wikipedia.org/wiki/Prefijos_del_Sistema_Internacional)
 
 ## ¿Tienes un gráfico de pacientes recuperados?
 
