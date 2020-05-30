@@ -7,9 +7,9 @@ Todos los gráficos son generados desde estadísticas del MINSAL ([repo de Jorge
 - Puede ser a largo plazo. La tasa de letalidad actual sólo habla bien del sistema sanitario chileno pero, si este llega a estar sobrepasado, la tasa se dispararía. 
 - Hay algunos cuestionamientos a la forma en que Chile ha atribuido la causal de COVID-19 a cada muerte.
 
-## ¿Por qué no está Ecuador todos los gráficos de Sudamérica?
+## ¿Por qué no está Ecuador todos los gráficos de Sudamérica? ¿Por qué Ecuador tiene cambios tan bruscos?
 
-Ecudor hatenido algunos problemas en sus datos. Hay más información técnica [aquí](https://github.com/CSSEGISandData/COVID-19/issues/2502). Fue quitado durante algunas semanas, pero aparece nuevamente en los gráficos generados desde el Sábado 30/05/2020.
+Ecudor ha tenido algunos problemas en sus datos. Hay más información técnica [aquí](https://github.com/CSSEGISandData/COVID-19/issues/2502). Fue quitado durante algunas semanas, pero aparece nuevamente en los gráficos generados desde el Sábado 30/05/2020.
 
 ## ¿Por qué algunos gráficos no tienen fecha?
 
