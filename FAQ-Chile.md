@@ -1,11 +1,15 @@
+## ¿Cuáles son las fuentes?
+
+Todos los gráficos son generados desde estadísticas del MINSAL ([repo de Jorge Pérez](https://github.com/jorgeperezrojas/covid19-data)), encuesta SOCHIMI ([planilla Jorge Pérez](https://docs.google.com/spreadsheets/d/1mLx2L8nMaRZu0Sy4lyFniDewl6jDcgnxB_d0lHG-boc/edit#gid=267863881)) y el [repositorio de JHU](https://github.com/CSSEGISandData/COVID-19). 
+
 ## Lo importante es la letalidad
 
 - Puede ser a largo plazo. La tasa de letalidad actual sólo habla bien del sistema sanitario chileno pero, si este llega a estar sobrepasado, la tasa se dispararía. 
 - Hay algunos cuestionamientos a la forma en que Chile ha atribuido la causal de COVID-19 a cada muerte.
 
-## ¿Por qué no está Ecuador en el gráfico de Sudamérica?
+## ¿Por qué no está Ecuador todos los gráficos de Sudamérica?
 
-Ecudor está con algunos problemas en sus datos. Hay más información técnica [aquí](https://github.com/CSSEGISandData/COVID-19/issues/2502).
+Ecudor hatenido algunos problemas en sus datos. Hay más información técnica [aquí](https://github.com/CSSEGISandData/COVID-19/issues/2502). Fue quitado durante algunas semanas, pero aparece nuevamente en los gráficos generados desde el Sábado 30/05/2020.
 
 ## ¿Por qué algunos gráficos no tienen fecha?
 
@@ -71,4 +75,4 @@ He estado publicando graficas desde finales de febrero y solo reflejan la realid
 
 ## El gráfico está malo/adulterado
 
-Todos los gráficos son generados desde estadísticas del MINSAL ([repo de Jorge Pérez](https://github.com/jorgeperezrojas/covid19-data)), encuesta SOCHIMI ([planilla Jorge Pérez](https://docs.google.com/spreadsheets/d/1mLx2L8nMaRZu0Sy4lyFniDewl6jDcgnxB_d0lHG-boc/edit#gid=267863881)) y el [repositorio de JHU](https://github.com/CSSEGISandData/COVID-19). Si crees que hay un error, puedes reportarlo [aquí](https://github.com/juancri/covid19-animation-generator/issues).
+Si crees que hay un error, puedes reportarlo [aquí](https://github.com/juancri/covid19-animation-generator/issues).
