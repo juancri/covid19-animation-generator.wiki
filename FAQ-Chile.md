@@ -1,6 +1,10 @@
 ## ¿Cuáles son las fuentes?
 
-Todos los gráficos son generados desde estadísticas del MINSAL ([repo de Jorge Pérez](https://github.com/jorgeperezrojas/covid19-data)), encuesta SOCHIMI ([planilla Jorge Pérez](https://docs.google.com/spreadsheets/d/1mLx2L8nMaRZu0Sy4lyFniDewl6jDcgnxB_d0lHG-boc/edit#gid=267863881)) y el [repositorio de JHU](https://github.com/CSSEGISandData/COVID-19). 
+Los gráficos son generados utilizando datos de estos repositorios:
+
+- MINSAL: [repo de Jorge Pérez](https://github.com/jorgeperezrojas/covid19-data)
+- Encuesta SOCHIMI: [planilla Jorge Pérez](https://docs.google.com/spreadsheets/d/1mLx2L8nMaRZu0Sy4lyFniDewl6jDcgnxB_d0lHG-boc/edit#gid=267863881)
+- [Repositorio de John Hopkins University - Center for Systems Science and Engineering](https://github.com/CSSEGISandData/COVID-19). 
 
 ## Lo importante es la letalidad
 
