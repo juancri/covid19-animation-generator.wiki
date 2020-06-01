@@ -8,7 +8,7 @@ Los gráficos son generados utilizando datos de estos repositorios:
 
 ## ¿Cómo se interpreta cada gráfico?
 
-Detalles en [Gráficos](./Gr%C3%A1ficos).
+Al final del título de cada gráfico publicado desde el 01/06/2020 puedes encontrar el código del gráfico correspondiente. Puedes usar ese código para buscar la explicación en la página [Gráficos](./Gr%C3%A1ficos).
 
 ## Lo importante es la letalidad
 
