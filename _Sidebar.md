@@ -1,0 +1,5 @@
+- [FAQ: Preguntas Frecuentes](./FAQ-Chile)
+- [Gráficos](./Gráficos)
+  - [[log] Última Semana (log) / Total (log)](.//Gráfico:-%5Blog%5D-Última-Semana-(log)---Total-(log))
+  - [[prom7] Promedio 7 días / fecha](./Gráfico:-%5Bprom7%5D-Promedio-7-días---fecha)
+  - [[lineal] Lineal / fecha](./Gráfico:-%5Blineal%5D-Lineal-por-fecha)
