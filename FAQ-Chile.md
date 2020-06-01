@@ -6,6 +6,10 @@ Los gráficos son generados utilizando datos de estos repositorios:
 - Encuesta SOCHIMI: [planilla Jorge Pérez](https://docs.google.com/spreadsheets/d/1mLx2L8nMaRZu0Sy4lyFniDewl6jDcgnxB_d0lHG-boc/edit#gid=267863881)
 - [Repositorio de John Hopkins University - Center for Systems Science and Engineering](https://github.com/CSSEGISandData/COVID-19). 
 
+## ¿Cómo se interpreta cada gráfico?
+
+Detalles en [Gráficos](./Gr%C3%A1ficos).
+
 ## Lo importante es la letalidad
 
 - Puede ser a largo plazo. La tasa de letalidad actual sólo habla bien del sistema sanitario chileno pero, si este llega a estar sobrepasado, la tasa se dispararía. 
@@ -17,7 +21,7 @@ Ecudor ha tenido algunos problemas en sus datos. Hay más información técnica 
 
 ## ¿Por qué algunos gráficos no tienen fecha?
 
-Esto permite ver el estado de cada serie (país, región, etc) según la cantidad de contagiados totales, en vez de la fecha (que en realidad es un dato irrelevante para el contagio del virus). Hay una explicación más detallada en [este video de minutephysics](https://www.youtube.com/watch?v=54XLXg4fYsc).
+Esto permite ver el estado de cada serie (país, región, etc) según la cantidad de contagiados totales, en vez de la fecha (que en realidad es un dato irrelevante para el contagio del virus). Hay una explicación más detallada en [este video de minutephysics](https://www.youtube.com/watch?v=54XLXg4fYsc). Más información en [Gráficos](./Gr%C3%A1ficos).
 
 ## ¿Cómo se interpretan los gráficos que no tienen fecha?
 
