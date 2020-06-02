@@ -1,1 +1,1 @@
-Welcome to the covid19-animation-generator wiki!
+Bienvenido a la Wiki ;)
