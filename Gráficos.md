@@ -15,7 +15,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - [#GraficoCovid011](#chile-y-otros-graficocovid011)
 - [#GraficoCovid012](#sudam%C3%A9rica-graficocovid012)
 - [#GraficoCovid013](#total-de-casos-covid-19-por-mill%C3%B3n-de-habitantes-15-pa%C3%ADses-con-m%C3%A1s-casos--sudam%C3%A9rica-graficocovid013)
-- [#GraficoCovid014](#casos-covid-19-por-mill%C3%B3n-de-habitantes-promedio-30-d%C3%ADas-graficocovid014)
+- [#GraficoCovid014](#casos-covid-19-por-mill%C3%B3n-de-habitantes-promedio-7-d%C3%ADas-graficocovid014)
 - [#GraficoCovid015](#15-pa%C3%ADses-con-m%C3%A1s-muertes-durante-la-%C3%BAltima-semana-graficocovid015)
 - [#GraficoCovid016](#muertes-sudam%C3%A9rica-graficocovid016)
 - [#GraficoCovid017](#comunas--cuarentenas-graficocovid017)
@@ -162,10 +162,10 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Fuente:** Estadísticas oficiales de cada país
 - **Repositorio:** [Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE](https://github.com/CSSEGISandData/COVID-19)
 
-### Casos COVID-19 por millón de habitantes (promedio 30 días) [#GraficoCovid014]
+### Casos COVID-19 por millón de habitantes (promedio 7 días) [#GraficoCovid014]
 
 - **Tipo:** [lineal / fecha](#lineal--fecha)
-- **Descripción:** Cantidad de casos confirmados de COVID-19 por millón de habitantes. Promedio diario durante los últimos 30 días.
+- **Descripción:** Cantidad de casos confirmados de COVID-19 por millón de habitantes. Promedio 7 días.
 - **Universo:** 15 países con total de casos más alto al día de la publicación del gráfico + países de Sudamérica
 - **Fuente:** Estadísticas oficiales de cada país
 - **Repositorio:** [Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE](https://github.com/CSSEGISandData/COVID-19)
