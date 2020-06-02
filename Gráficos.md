@@ -1,8 +1,28 @@
 Cada uno de los gráficos utiliza parámetros específicos que cumplen la función de comunicar los datos de una manera más simple. La siguiente es una lista de los tipos de gráficos publicados en Twitter, Instagram y Facebook. Al final del título de cada gráfico publicado desde el 01/06/2020 puedes encontrar el código del gráfico correspondiente.
 
+## Listado
+
+- [#GraficoCovid001](#chile-regiones-graficocovid001)
+- [#GraficoCovid002](#chile-graficocovid002)
+- [#GraficoCovid003](#chile---regiones-norte-graficocovid003)
+- [#GraficoCovid004](#chile---regiones-centro-graficocovid004)
+- [#GraficoCovid005](#chile---regiones-sur-graficocovid005)
+- [#GraficoCovid006](#uso-de-camas-unidad-paciente-cr%C3%ADtico-porcentaje-chile-graficocovid006)
+- [#GraficoCovid007](#tasa-de-positivos-tests-pcr-chile-graficocovid007)
+- [#GraficoCovid008](#tests-pcr-chile-graficocovid008)
+- [#GraficoCovid009](#pacientes-en-uci-con-covid-19-chile-graficocovid009)
+- [#GraficoCovid010](#muertes-diarias-por-covid-19-chile-graficocovid010)
+- [#GraficoCovid011](#chile-y-otros-graficocovid011)
+- [#GraficoCovid012](#sudam%C3%A9rica-graficocovid012)
+- [#GraficoCovid013](#total-de-casos-covid-19-por-mill%C3%B3n-de-habitantes-15-pa%C3%ADses-con-m%C3%A1s-casos--sudam%C3%A9rica-graficocovid013)
+- [#GraficoCovid014](#casos-covid-19-por-mill%C3%B3n-de-habitantes-promedio-30-d%C3%ADas-graficocovid014)
+- [#GraficoCovid015](#15-pa%C3%ADses-con-m%C3%A1s-muertes-durante-la-%C3%BAltima-semana-graficocovid015)
+- [#GraficoCovid016](#muertes-sudam%C3%A9rica-graficocovid016)
+- [#GraficoCovid017](#comunas--cuarentenas-graficocovid017)
+
 ## Gráficos
 
-### Chile (Regiones) [Gráfico #001]
+### Chile (Regiones) [#GraficoCovid001]
 
 - **Tipo:** [Ultima semana (log) / total confirmados (log)](#ultima-semana-log--total-confirmados-log)
 - **Descripción:** Tendencia de la tasa de contagio de COVID-19 para cada una de las regiones de Chile
@@ -10,7 +30,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Fuente:** MINSAL
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
 
-### Chile [Gráfico #002]
+### Chile [#GraficoCovid002]
 
 - **Tipo:** [Ultima semana (log) / total confirmados (log)](#ultima-semana-log--total-confirmados-log)
 - **Descripción:** Tendencia de la tasa de contagio de COVID-19 para cada Chile
@@ -18,7 +38,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Fuente:** MINSAL
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
 
-### Chile - Regiones Norte [Gráfico #003]
+### Chile - Regiones Norte [#GraficoCovid003]
 
 - **Tipo:** [Ultima semana (log) / total confirmados (log)](#ultima-semana-log--total-confirmados-log)
 - **Descripción:** Tendencia de la tasa de contagio de COVID-19 para cada las regiones del Norte de Chile
@@ -31,7 +51,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Fuente:** MINSAL
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
 
-### Chile - Regiones Centro [Gráfico #004]
+### Chile - Regiones Centro [#GraficoCovid004]
 
 - **Tipo:** [Ultima semana (log) / total confirmados (log)](#ultima-semana-log--total-confirmados-log)
 - **Descripción:** Tendencia de la tasa de contagio de COVID-19 para cada las regiones del Centro de Chile (excepto Región Metropolitana)
@@ -44,7 +64,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Fuente:** MINSAL
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
 
-### Chile - Regiones Sur [Gráfico #005]
+### Chile - Regiones Sur [#GraficoCovid005]
 
 - **Tipo:** [Ultima semana (log) / total confirmados (log)](#ultima-semana-log--total-confirmados-log)
 - **Descripción:** Tendencia de la tasa de contagio de COVID-19 para cada las regiones del Sur de Chile
@@ -57,7 +77,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Fuente:** MINSAL
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
 
-### Uso de camas Unidad Paciente Crítico (porcentaje), Chile [Gráfico #006]
+### Uso de camas Unidad Paciente Crítico (porcentaje), Chile [#GraficoCovid006]
 
 - **Tipo:** [lineal / fecha](#lineal--fecha)
 - **Descripción:** Uso de camas de Unidades de Paciente crítico en Chile. La Unidad de Paciente Crítico incluye tratamientos intermedios y cuidados intensivos.
@@ -65,7 +85,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Fuente:** Encuesta SOCHIMI
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
 
-### Tasa de positivos tests PCR, Chile [Gráfico #007]
+### Tasa de positivos tests PCR, Chile [#GraficoCovid007]
 
 - **Tipo:** [lineal / fecha](#lineal--fecha)
 - **Descripción:** Tasa de exámenes PCR positivos sobre la cantidad total de exámenes informados. Se utiliza el promedio 7 días para suavizar la curva y apreciar mejor la tendencia.
@@ -73,7 +93,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Fuente:** MINSAL
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
 
-### Tests PCR, Chile [Gráfico #008]
+### Tests PCR, Chile [#GraficoCovid008]
 
 - **Tipo:** [lineal / fecha](#lineal--fecha)
 - **Descripción:** Cantidad de exámenes PCR positivos y negativos. Se utiliza el promedio 7 días para suavizar la curva y apreciar mejor la tendencia.
@@ -81,7 +101,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Fuente:** MINSAL
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
 
-### Pacientes en UCI con COVID-19, Chile [Gráfico #009]
+### Pacientes en UCI con COVID-19, Chile [#GraficoCovid009]
 
 - **Tipo:** [lineal / fecha](#lineal--fecha)
 - **Descripción:** Cantidad de pacientes COVID-19 en Unidad de Cuidados Intensivos
@@ -89,7 +109,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Fuente:** MINSAL
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
 
-### Muertes diarias por COVID-19, Chile [Gráfico #010]
+### Muertes diarias por COVID-19, Chile [#GraficoCovid010]
 
 - **Tipo:** [lineal / fecha](#lineal--fecha)
 - **Descripción:** Muertes diarias atribuidas a COVID-19. Se utiliza el promedio 7 días para suavizar la curva y apreciar mejor la tendencia.
@@ -97,7 +117,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Fuente:** MINSAL
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
 
-### Chile y otros [Gráfico #011]
+### Chile y otros [#GraficoCovid011]
 
 - **Tipo:** [Ultima semana (log) / total confirmados (log)](#ultima-semana-log--total-confirmados-log)
 - **Descripción:** Tendencia de la tasa de contagio de COVID-19 para Chile y otros países
@@ -116,7 +136,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Fuente:** Estadísticas oficiales de cada país
 - **Repositorio:** [Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE](https://github.com/CSSEGISandData/COVID-19)
 
-### Sudamérica [Gráfico #012]
+### Sudamérica [#GraficoCovid012]
 
 - **Tipo:** [Ultima semana (log) / total confirmados (log)](#ultima-semana-log--total-confirmados-log)
 - **Descripción:** Tendencia de la tasa de contagio de COVID-19 para países de Sudamérica
@@ -134,7 +154,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Fuente:** Estadísticas oficiales de cada país
 - **Repositorio:** [Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE](https://github.com/CSSEGISandData/COVID-19)
 
-### Total de casos COVID-19 por millón de habitantes, 15 países con más casos + Sudamérica [Gráfico #013]
+### Total de casos COVID-19 por millón de habitantes, 15 países con más casos + Sudamérica [#GraficoCovid013]
 
 - **Tipo:** [lineal / fecha](#lineal--fecha)
 - **Descripción:** Cantidad de casos confirmados de COVID-19 por millón de habitantes
@@ -142,7 +162,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Fuente:** Estadísticas oficiales de cada país
 - **Repositorio:** [Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE](https://github.com/CSSEGISandData/COVID-19)
 
-### Casos COVID-19 por millón de habitantes (promedio 30 días) [Gráfico #014]
+### Casos COVID-19 por millón de habitantes (promedio 30 días) [#GraficoCovid014]
 
 - **Tipo:** [lineal / fecha](#lineal--fecha)
 - **Descripción:** Cantidad de casos confirmados de COVID-19 por millón de habitantes. Promedio diario durante los últimos 30 días.
@@ -151,7 +171,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Repositorio:** [Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE](https://github.com/CSSEGISandData/COVID-19)
 - **Nota:** Este gráfico en particular no muestra el total de casos desde el inicio de la pandemia (ver el gráfico anterior), sino que muestra el promedio de 30 días hasta la fecha indicada en el eje X. Esto permite analizar la tendencia en el tiempo. Países que tuvieron peaks antes, aparecen con una curva en descenso. Países que tienen un peak actualmente, aparecen con una curva en ascenso.
 
-### 15 países con más muertes durante la última semana [Gráfico #015]
+### 15 países con más muertes durante la última semana [#GraficoCovid015]
 
 - **Tipo:** [Ultima semana (log) / total confirmados (log)](#ultima-semana-log--total-confirmados-log)
 - **Descripción:** Tendencia de la cantidad de muertes por COVID-19
@@ -159,7 +179,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Fuente:** Estadísticas oficiales de cada país
 - **Repositorio:** [Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE](https://github.com/CSSEGISandData/COVID-19)
 
-### Muertes, Sudamérica [Gráfico #016]
+### Muertes, Sudamérica [#GraficoCovid016]
 
 - **Tipo:** [Ultima semana (log) / total confirmados (log)](#ultima-semana-log--total-confirmados-log)
 - **Descripción:** Tendencia de la cantidad de muertes por COVID-19
@@ -176,7 +196,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Fuente:** Estadísticas oficiales de cada país
 - **Repositorio:** [Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE](https://github.com/CSSEGISandData/COVID-19)
 
-### Comunas / Cuarentenas [Gráfico #017]
+### Comunas / Cuarentenas [#GraficoCovid017]
 
 - **Tipo:** [Ultima semana (log) / total confirmados (log)](#ultima-semana-log--total-confirmados-log)
 - **Descripción:** Tendencia de la tasa de contagio de COVID-19 por comunas
