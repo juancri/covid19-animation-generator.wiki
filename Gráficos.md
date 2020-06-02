@@ -169,7 +169,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Universo:** 15 países con total de casos más alto al día de la publicación del gráfico + países de Sudamérica
 - **Fuente:** Estadísticas oficiales de cada país
 - **Repositorio:** [Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE](https://github.com/CSSEGISandData/COVID-19)
-- **Nota:** Este gráfico en particular no muestra el total de casos desde el inicio de la pandemia (ver el gráfico anterior), sino que muestra el promedio de 30 días hasta la fecha indicada en el eje X. Esto permite analizar la tendencia en el tiempo. Países que tuvieron peaks antes, aparecen con una curva en descenso. Países que tienen un peak actualmente, aparecen con una curva en ascenso.
+- **Nota:** Este gráfico en particular no muestra el total de casos desde el inicio de la pandemia (ver el gráfico anterior), sino que muestra el promedio de 7 días hasta la fecha indicada en el eje X. Esto permite analizar la tendencia en el tiempo. Países que tuvieron peaks antes, aparecen con una curva en descenso. Países que tienen un peak actualmente, aparecen con una curva en ascenso.
 
 ### 15 países con más muertes durante la última semana [#GraficoCovid015]
 
