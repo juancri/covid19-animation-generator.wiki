@@ -22,7 +22,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 
 ## Gráficos
 
-### Chile (Regiones) [#GraficoCovid001]
+### Chile (Regiones) [[#GraficoCovid001](https://twitter.com/search?q=%23GraficoCovid001)]
 
 - **Tipo:** [Ultima semana (log) / total confirmados (log)](#ultima-semana-log--total-confirmados-log)
 - **Descripción:** Tendencia de la tasa de contagio de COVID-19 para cada una de las regiones de Chile
