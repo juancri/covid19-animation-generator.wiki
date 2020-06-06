@@ -209,7 +209,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 ### Tasa de mortalidad (Sudamérica) [[#GraficoCovid018](https://twitter.com/search?q=%23GraficoCovid018)]
 
 - **Tipo:** [lineal / fecha](#lineal--fecha)
-- **Descripción:** Total de casos detectados de COVID-19 / muertes atribuidas a COVID-19
+- **Descripción:** Muertes atribuidas a COVID-19 / Total de casos detectados de COVID-19
 - **Universo:** 
   - Argentina
   - Brasil
