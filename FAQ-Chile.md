@@ -14,6 +14,7 @@ Al final del título de cada gráfico publicado desde el 01/06/2020 puedes encon
 
 - Puede ser a largo plazo. La tasa de letalidad actual sólo habla bien del sistema sanitario chileno pero, si este llega a estar sobrepasado, la tasa se dispararía. 
 - Hay algunos cuestionamientos a la forma en que Chile ha atribuido la causal de COVID-19 a cada muerte.
+- Desde el 5 de junio, se publica [esta animación de la letalidad en Sudamérica](https://github.com/juancri/covid19-animation-generator/wiki/Gr%C3%A1ficos#tasa-de-mortalidad-sudam%C3%A9rica-graficocovid018)
 
 ## ¿Por qué no está Ecuador todos los gráficos de Sudamérica? ¿Por qué Ecuador tiene cambios tan bruscos?
 
