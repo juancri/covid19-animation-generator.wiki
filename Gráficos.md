@@ -19,7 +19,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - [#GraficoCovid015](#15-pa%C3%ADses-con-m%C3%A1s-muertes-durante-la-%C3%BAltima-semana-graficocovid015)
 - [#GraficoCovid016](#muertes-sudam%C3%A9rica-graficocovid016)
 - [#GraficoCovid017](#comunas--cuarentenas-graficocovid017)
-- [#GraficoCovid018](#tasa-de-mortalidad-sudam%C3%A9rica-graficocovid018)
+- [#GraficoCovid018](#tasa-de-letalidad-sudam%C3%A9rica-graficocovid018)
 
 ## Gráficos
 
@@ -206,7 +206,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
 - **Nota:** El color de la curva varía según el estado de la comuna. Ver [preguntas frecuentes](./FAQ-Chile#en-las-gr%C3%A1ficas-de-cuarentenas-qu%C3%A9-significan-los-colores).
 
-### Tasa de mortalidad (Sudamérica) [[#GraficoCovid018](https://twitter.com/search?q=%23GraficoCovid018)]
+### Tasa de letalidad (Sudamérica) [[#GraficoCovid018](https://twitter.com/search?q=%23GraficoCovid018)]
 
 - **Tipo:** [lineal / fecha](#lineal--fecha)
 - **Descripción:** Muertes atribuidas a COVID-19 / Total de casos detectados de COVID-19
