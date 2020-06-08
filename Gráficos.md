@@ -201,7 +201,41 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 
 - **Tipo:** [Ultima semana (log) / total confirmados (log)](#ultima-semana-log--total-confirmados-log)
 - **Descripción:** Tendencia de la tasa de contagio de COVID-19 por comunas
-- **Universo:** Indicado en cada gráfico
+- **Universo:** Cada publicación incluye una o más comunas. Las comunas para las cuales se están generando gráficas dos veces por semana son:
+  - Antofagasta
+  - Cerrillos
+  - Chillán
+  - El Bosque
+  - Independencia
+  - Iquique / Alto Hospicio
+  - La Florida
+  - La Granja
+  - La Pintana
+  - La Reina
+  - Lo Barnechea
+  - Lo Espejo
+  - Las Condes
+  - Los Ángeles
+  - Macul
+  - Maipú
+  - Ñuñoa
+  - Pedro Aguirre Cerda
+  - Peñalolén
+  - Providencia
+  - Puente Alto
+  - Recoleta
+  - San Bernardo
+  - San Joaquín
+  - San Miguel
+  - San Ramón
+  - Santiago
+  - Pudahuel
+  - Punta Arenas
+  - Quilicura
+  - Quinta Normal
+  - Temuco
+  - Valparaíso / Viña del Mar
+  - Vitacura
 - **Fuente:** MINSAL
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
 - **Nota:** El color de la curva varía según el estado de la comuna. Ver [preguntas frecuentes](./FAQ-Chile#en-las-gr%C3%A1ficas-de-cuarentenas-qu%C3%A9-significan-los-colores).
