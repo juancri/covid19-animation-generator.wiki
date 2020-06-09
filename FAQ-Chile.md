@@ -16,6 +16,10 @@ Al final del título de cada gráfico publicado desde el 01/06/2020 puedes encon
 - Hay algunos cuestionamientos a la forma en que Chile ha atribuido la causal de COVID-19 a cada muerte.
 - Desde el 5 de junio, se publica [esta animación de la letalidad en Sudamérica](https://github.com/juancri/covid19-animation-generator/wiki/Gr%C3%A1ficos#tasa-de-mortalidad-sudam%C3%A9rica-graficocovid018)
 
+## ¿Por qué en algunos gráficos la curva de Chile tiene saltos o tiene una línea punteada?
+
+Esto se debe al [cambio metodológico para el cálculo de muertes vinculadas a COVID-19](https://www.biobiochile.cl/noticias/nacional/chile/2020/06/08/guia-definitiva-evitar-contagiarte-covid-19.shtml). La línea punteada o los saltos permiten identificar el cambio de estrategia (entre el 06/06/2020 y el 08/06/2020, dependiendo del gráfico).
+
 ## ¿Por qué no está Ecuador todos los gráficos de Sudamérica? ¿Por qué Ecuador tiene cambios tan bruscos?
 
 Ecudor ha tenido algunos problemas en sus datos. Hay más información técnica [aquí](https://github.com/CSSEGISandData/COVID-19/issues/2502). Fue quitado durante algunas semanas, pero aparece nuevamente en los gráficos generados desde el Sábado 30/05/2020.
