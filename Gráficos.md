@@ -20,6 +20,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - [#GraficoCovid016](#muertes-sudam%C3%A9rica-graficocovid016)
 - [#GraficoCovid017](#comunas--cuarentenas-graficocovid017)
 - [#GraficoCovid018](#tasa-de-letalidad-sudam%C3%A9rica-graficocovid018)
+- [#GraficoCovid019](#chile---regi%C3%B3n-metropolitana-graficocovid019)
 
 ## Gráficos
 
@@ -256,6 +257,14 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
   - Chile
 - **Fuente:** Estadísticas oficiales de cada país
 - **Repositorio:** [Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE](https://github.com/CSSEGISandData/COVID-19)
+
+### Chile - Región Metropolitana [[#GraficoCovid019](https://twitter.com/search?q=%23GraficoCovid019)]
+
+- **Tipo:** [Ultima semana (log) / total confirmados (log)](#ultima-semana-log--total-confirmados-log)
+- **Descripción:** Tendencia de la tasa de contagio de COVID-19 para la Región Metropolitana de Chile
+- **Universo:** Región Metropolitana
+- **Fuente:** MINSAL
+- **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
 
 ## Tipos de gráficos
 
