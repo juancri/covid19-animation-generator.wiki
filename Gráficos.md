@@ -147,7 +147,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
   - Chile
 - **Fuente:** Estadísticas oficiales de cada país
 - **Repositorio:** [Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE](https://github.com/CSSEGISandData/COVID-19)
-- **Publicación:** Cada noche, aproximadamente a las 21:00 horas (horario de Santiago), una vez actualizados los datos de JHU
+- **Publicación:** Cada noche, aproximadamente a la medianoche (horario de Santiago), una vez actualizados los datos de JHU
 
 ### Sudamérica [[#GraficoCovid012](https://twitter.com/search?q=%23GraficoCovid012)]
 
@@ -166,7 +166,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
   - Chile
 - **Fuente:** Estadísticas oficiales de cada país
 - **Repositorio:** [Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE](https://github.com/CSSEGISandData/COVID-19)
-- **Publicación:** Cada noche, aproximadamente a las 21:00 horas (horario de Santiago), una vez actualizados los datos de JHU
+- **Publicación:** Cada noche, aproximadamente a la medianoche (horario de Santiago), una vez actualizados los datos de JHU
 
 ### Total de casos COVID-19 por millón de habitantes, 15 países con más casos + Sudamérica [[#GraficoCovid013](https://twitter.com/search?q=%23GraficoCovid013)]
 
@@ -175,7 +175,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Universo:** 15 países con total de casos más alto al día de la publicación del gráfico + países de Sudamérica
 - **Fuente:** Estadísticas oficiales de cada país
 - **Repositorio:** [Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE](https://github.com/CSSEGISandData/COVID-19)
-- **Publicación:** Cada noche, aproximadamente a las 21:00 horas (horario de Santiago), una vez actualizados los datos de JHU
+- **Publicación:** Cada noche, aproximadamente a la medianoche (horario de Santiago), una vez actualizados los datos de JHU
 
 ### Casos COVID-19 por millón de habitantes (promedio 7 días) [[#GraficoCovid014](https://twitter.com/search?q=%23GraficoCovid014)]
 
@@ -184,7 +184,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Universo:** 15 países con total de casos más alto al día de la publicación del gráfico + países de Sudamérica
 - **Fuente:** Estadísticas oficiales de cada país
 - **Repositorio:** [Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE](https://github.com/CSSEGISandData/COVID-19)
-- **Publicación:** Cada noche, aproximadamente a las 21:00 horas (horario de Santiago), una vez actualizados los datos de JHU
+- **Publicación:** Cada noche, aproximadamente a la medianoche (horario de Santiago), una vez actualizados los datos de JHU
 - **Nota:** Este gráfico en particular no muestra el total de casos desde el inicio de la pandemia (ver el gráfico anterior), sino que muestra el promedio de 7 días hasta la fecha indicada en el eje X. Esto permite analizar la tendencia en el tiempo. Países que tuvieron peaks antes, aparecen con una curva en descenso. Países que tienen un peak actualmente, aparecen con una curva en ascenso.
 
 ### 15 países con más muertes durante la última semana [[#GraficoCovid015](https://twitter.com/search?q=%23GraficoCovid015)]
@@ -194,7 +194,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Universo:** 15 países por más muertes por COVID-19 durante la última semana
 - **Fuente:** Estadísticas oficiales de cada país
 - **Repositorio:** [Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE](https://github.com/CSSEGISandData/COVID-19)
-- **Publicación:** Cada noche, aproximadamente a las 21:00 horas (horario de Santiago), una vez actualizados los datos de JHU
+- **Publicación:** Cada noche, aproximadamente a la medianoche (horario de Santiago), una vez actualizados los datos de JHU
 
 ### Muertes, Sudamérica [[#GraficoCovid016](https://twitter.com/search?q=%23GraficoCovid016)]
 
@@ -212,7 +212,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
   - Chile
 - **Fuente:** Estadísticas oficiales de cada país
 - **Repositorio:** [Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE](https://github.com/CSSEGISandData/COVID-19)
-- **Publicación:** Cada noche, aproximadamente a las 21:00 horas (horario de Santiago), una vez actualizados los datos de JHU
+- **Publicación:** Cada noche, aproximadamente a la medianoche (horario de Santiago), una vez actualizados los datos de JHU
 
 ### Comunas / Cuarentenas [[#GraficoCovid017](https://twitter.com/search?q=%23GraficoCovid017)]
 
@@ -274,7 +274,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
   - Chile
 - **Fuente:** Estadísticas oficiales de cada país
 - **Repositorio:** [Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE](https://github.com/CSSEGISandData/COVID-19)
-- **Publicación:** Cada noche, aproximadamente a las 21:00 horas (horario de Santiago), una vez actualizados los datos de JHU
+- **Publicación:** Cada noche, aproximadamente a la medianoche (horario de Santiago), una vez actualizados los datos de JHU
 
 ### Chile - Región Metropolitana [[#GraficoCovid019](https://twitter.com/search?q=%23GraficoCovid019)]
 
