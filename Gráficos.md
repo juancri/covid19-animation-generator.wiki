@@ -31,6 +31,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Universo:** Regiones de Chile
 - **Fuente:** MINSAL
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
+- **Publicación:** Cada día, durante la mañana (horario de Santiago), una vez publicado el reporte del MINSAL
 
 ### Chile [[#GraficoCovid002](https://twitter.com/search?q=%23GraficoCovid002)]
 
@@ -39,6 +40,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Universo:** Chile
 - **Fuente:** MINSAL
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
+- **Publicación:** Cada día, durante la mañana (horario de Santiago), una vez publicado el reporte del MINSAL
 
 ### Chile - Regiones Norte [[#GraficoCovid003](https://twitter.com/search?q=%23GraficoCovid003)]
 
@@ -52,6 +54,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
   - Coquimbo
 - **Fuente:** MINSAL
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
+- **Publicación:** Cada día (horario variable)
 
 ### Chile - Regiones Centro [[#GraficoCovid004](https://twitter.com/search?q=%23GraficoCovid004)]
 
@@ -65,6 +68,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
   - Biobío
 - **Fuente:** MINSAL
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
+- **Publicación:** Cada día (horario variable)
 
 ### Chile - Regiones Sur [[#GraficoCovid005](https://twitter.com/search?q=%23GraficoCovid005)]
 
@@ -78,6 +82,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
   - Magallanes
 - **Fuente:** MINSAL
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
+- **Publicación:** Cada día (horario variable)
 
 ### Uso de camas Unidad Paciente Crítico (porcentaje), Chile [[#GraficoCovid006](https://twitter.com/search?q=%23GraficoCovid006)]
 
@@ -86,6 +91,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Universo:** Chile
 - **Fuente:** Encuesta SOCHIMI
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
+- **Publicación:** Cada día, durante la mañana (horario de Santiago), una vez publicada la encuesta de la SOCHIMI
 
 ### Tasa de positivos tests PCR, Chile [[#GraficoCovid007](https://twitter.com/search?q=%23GraficoCovid007)]
 
@@ -94,6 +100,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Universo:** Chile
 - **Fuente:** MINSAL
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
+- **Publicación:** Cada día, durante la mañana (horario de Santiago), una vez publicado el reporte del MINSAL
 
 ### Tests PCR, Chile [[#GraficoCovid008](https://twitter.com/search?q=%23GraficoCovid008)]
 
@@ -102,6 +109,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Universo:** Chile
 - **Fuente:** MINSAL
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
+- **Publicación:** Cada día, durante la mañana (horario de Santiago), una vez publicado el reporte del MINSAL
 
 ### Pacientes en UCI con COVID-19, Chile [[#GraficoCovid009](https://twitter.com/search?q=%23GraficoCovid009)]
 
@@ -110,6 +118,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Universo:** Chile
 - **Fuente:** MINSAL
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
+- **Publicación:** Cada día, durante la mañana (horario de Santiago), una vez publicado el reporte del MINSAL
 
 ### Muertes diarias por COVID-19, Chile [[#GraficoCovid010](https://twitter.com/search?q=%23GraficoCovid010)]
 
@@ -118,6 +127,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Universo:** Chile
 - **Fuente:** MINSAL
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
+- **Publicación:** Cada día, durante la mañana (horario de Santiago), una vez publicado el reporte del MINSAL
 
 ### Chile y otros [[#GraficoCovid011](https://twitter.com/search?q=%23GraficoCovid011)]
 
@@ -137,6 +147,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
   - Chile
 - **Fuente:** Estadísticas oficiales de cada país
 - **Repositorio:** [Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE](https://github.com/CSSEGISandData/COVID-19)
+- **Publicación:** Cada noche, aproximadamente a las 21:00 horas (horario de Santiago), una vez actualizados los datos de JHU
 
 ### Sudamérica [[#GraficoCovid012](https://twitter.com/search?q=%23GraficoCovid012)]
 
@@ -155,6 +166,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
   - Chile
 - **Fuente:** Estadísticas oficiales de cada país
 - **Repositorio:** [Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE](https://github.com/CSSEGISandData/COVID-19)
+- **Publicación:** Cada noche, aproximadamente a las 21:00 horas (horario de Santiago), una vez actualizados los datos de JHU
 
 ### Total de casos COVID-19 por millón de habitantes, 15 países con más casos + Sudamérica [[#GraficoCovid013](https://twitter.com/search?q=%23GraficoCovid013)]
 
@@ -163,6 +175,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Universo:** 15 países con total de casos más alto al día de la publicación del gráfico + países de Sudamérica
 - **Fuente:** Estadísticas oficiales de cada país
 - **Repositorio:** [Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE](https://github.com/CSSEGISandData/COVID-19)
+- **Publicación:** Cada noche, aproximadamente a las 21:00 horas (horario de Santiago), una vez actualizados los datos de JHU
 
 ### Casos COVID-19 por millón de habitantes (promedio 7 días) [[#GraficoCovid014](https://twitter.com/search?q=%23GraficoCovid014)]
 
@@ -171,6 +184,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Universo:** 15 países con total de casos más alto al día de la publicación del gráfico + países de Sudamérica
 - **Fuente:** Estadísticas oficiales de cada país
 - **Repositorio:** [Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE](https://github.com/CSSEGISandData/COVID-19)
+- **Publicación:** Cada noche, aproximadamente a las 21:00 horas (horario de Santiago), una vez actualizados los datos de JHU
 - **Nota:** Este gráfico en particular no muestra el total de casos desde el inicio de la pandemia (ver el gráfico anterior), sino que muestra el promedio de 7 días hasta la fecha indicada en el eje X. Esto permite analizar la tendencia en el tiempo. Países que tuvieron peaks antes, aparecen con una curva en descenso. Países que tienen un peak actualmente, aparecen con una curva en ascenso.
 
 ### 15 países con más muertes durante la última semana [[#GraficoCovid015](https://twitter.com/search?q=%23GraficoCovid015)]
@@ -180,6 +194,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Universo:** 15 países por más muertes por COVID-19 durante la última semana
 - **Fuente:** Estadísticas oficiales de cada país
 - **Repositorio:** [Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE](https://github.com/CSSEGISandData/COVID-19)
+- **Publicación:** Cada noche, aproximadamente a las 21:00 horas (horario de Santiago), una vez actualizados los datos de JHU
 
 ### Muertes, Sudamérica [[#GraficoCovid016](https://twitter.com/search?q=%23GraficoCovid016)]
 
@@ -197,6 +212,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
   - Chile
 - **Fuente:** Estadísticas oficiales de cada país
 - **Repositorio:** [Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE](https://github.com/CSSEGISandData/COVID-19)
+- **Publicación:** Cada noche, aproximadamente a las 21:00 horas (horario de Santiago), una vez actualizados los datos de JHU
 
 ### Comunas / Cuarentenas [[#GraficoCovid017](https://twitter.com/search?q=%23GraficoCovid017)]
 
@@ -239,6 +255,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
   - Vitacura
 - **Fuente:** MINSAL
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
+- **Publicación:** Dos veces por semana (usualmente martes/miércoles y viernes/sábado), una vez publicado el reporte epidemiológico del MINSAL
 - **Nota:** El color de la curva varía según el estado de la comuna. Ver [preguntas frecuentes](./FAQ-Chile#en-las-gr%C3%A1ficas-de-cuarentenas-qu%C3%A9-significan-los-colores).
 
 ### Tasa de letalidad (Sudamérica) [[#GraficoCovid018](https://twitter.com/search?q=%23GraficoCovid018)]
@@ -257,6 +274,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
   - Chile
 - **Fuente:** Estadísticas oficiales de cada país
 - **Repositorio:** [Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE](https://github.com/CSSEGISandData/COVID-19)
+- **Publicación:** Cada noche, aproximadamente a las 21:00 horas (horario de Santiago), una vez actualizados los datos de JHU
 
 ### Chile - Región Metropolitana [[#GraficoCovid019](https://twitter.com/search?q=%23GraficoCovid019)]
 
@@ -265,6 +283,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Universo:** Región Metropolitana
 - **Fuente:** MINSAL
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
+- **Publicación:** Cada día, durante la mañana (horario de Santiago), una vez publicado el reporte del MINSAL
 
 ## Tipos de gráficos
 
