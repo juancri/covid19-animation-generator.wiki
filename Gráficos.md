@@ -21,6 +21,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - [#GraficoCovid017](#comunas--cuarentenas-graficocovid017)
 - [#GraficoCovid018](#tasa-de-letalidad-sudam%C3%A9rica-graficocovid018)
 - [#GraficoCovid019](#chile---regi%C3%B3n-metropolitana-graficocovid019)
+- [#GraficoCovid020](#muertes-por-mill%C3%B3n-de-habitantes-sudam%C3%A9rica-graficocovid020)
 
 ## Gráficos
 
@@ -284,6 +285,24 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Fuente:** MINSAL
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
 - **Publicación:** Cada día, durante la mañana (horario de Santiago), una vez publicado el reporte del MINSAL
+
+### Muertes por millón de habitantes, Sudamérica [[#GraficoCovid020](https://twitter.com/search?q=%23GraficoCovid020)]
+
+- **Tipo:** [lineal / fecha](#lineal--fecha)
+- **Descripción:** Muertes atribuidas a COVID-19 / Millón de habitantes
+- **Universo:** 
+  - Argentina
+  - Brasil
+  - Bolivia
+  - Uruguay
+  - Paraguay
+  - Perú
+  - Colombia
+  - Venezuela
+  - Chile
+- **Fuente:** Estadísticas oficiales de cada país
+- **Repositorio:** [Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE](https://github.com/CSSEGISandData/COVID-19)
+- **Publicación:** Cada noche, aproximadamente a la medianoche (horario de Santiago), una vez actualizados los datos de JHU
 
 ## Tipos de gráficos
 
