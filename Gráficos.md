@@ -19,7 +19,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - [#GraficoCovid015](#15-pa%C3%ADses-con-m%C3%A1s-muertes-durante-la-%C3%BAltima-semana-graficocovid015)
 - [#GraficoCovid016](#muertes-sudam%C3%A9rica-graficocovid016)
 - [#GraficoCovid017](#comunas--cuarentenas-graficocovid017)
-- [#GraficoCovid018](#tasa-de-letalidad-sudam%C3%A9rica-graficocovid018)
+- [#GraficoCovid018](#letalidad-sudam%C3%A9rica-graficocovid018)
 - [#GraficoCovid019](#chile---regi%C3%B3n-metropolitana-graficocovid019)
 - [#GraficoCovid020](#muertes-por-mill%C3%B3n-de-habitantes-sudam%C3%A9rica-graficocovid020)
 - [#GraficoCovid021](#10-pa%C3%ADses-con-m%C3%A1s-muertes-durante-la-%C3%BAltima-semana-graficocovid021)
@@ -261,7 +261,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Publicación:** Dos veces por semana (usualmente martes/miércoles y viernes/sábado), una vez publicado el reporte epidemiológico del MINSAL
 - **Nota:** El color de la curva varía según el estado de la comuna. Ver [preguntas frecuentes](./FAQ-Chile#en-las-gr%C3%A1ficas-de-cuarentenas-qu%C3%A9-significan-los-colores).
 
-### Tasa de letalidad (Sudamérica) [[#GraficoCovid018](https://twitter.com/search?q=%23GraficoCovid018)]
+### Letalidad (Sudamérica) [[#GraficoCovid018](https://twitter.com/search?q=%23GraficoCovid018)]
 
 - **Tipo:** [lineal / fecha](#lineal--fecha)
 - **Descripción:** Muertes atribuidas a COVID-19 / Total de casos detectados de COVID-19
