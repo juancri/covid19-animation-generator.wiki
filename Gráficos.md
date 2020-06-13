@@ -23,6 +23,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - [#GraficoCovid019](#chile---regi%C3%B3n-metropolitana-graficocovid019)
 - [#GraficoCovid020](#muertes-por-mill%C3%B3n-de-habitantes-sudam%C3%A9rica-graficocovid020)
 - [#GraficoCovid021](#10-pa%C3%ADses-con-m%C3%A1s-muertes-durante-la-%C3%BAltima-semana-graficocovid021)
+- [#GraficoCovid022](#tasa-de-positivos-tests-pcr-regi%C3%B3n-metropolitana-chile-graficocovid022)
 
 ## Gráficos
 
@@ -314,6 +315,16 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Fuente:** Estadísticas oficiales de cada país
 - **Repositorio:** [Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE](https://github.com/CSSEGISandData/COVID-19)
 - **Publicación:** Cada noche, aproximadamente a la medianoche (horario de Santiago), una vez actualizados los datos de JHU
+
+### Tasa de positivos tests PCR, Región Metropolitana, Chile [[#GraficoCovid022](https://twitter.com/search?q=%23GraficoCovid022)]
+
+- **Tipo:** [lineal / fecha](#lineal--fecha)
+- **Descripción:** Tasa de exámenes PCR positivos sobre la cantidad total de exámenes informados. Se utiliza el promedio 7 días para suavizar la curva y apreciar mejor la tendencia.
+- **Universo:** Región Metropolitana, Chile
+- **Fuente:** MINSAL
+- **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
+- **Publicación:** Cada día, durante la mañana (horario de Santiago), una vez publicado el reporte del MINSAL
+- **Notas:** Este gráfico tiene un salto desde el 01/06/2020 al 10/06/2020 debido a que la información no fue publicada en el reporte diario del MINSAL. [Fuente](https://github.com/jorgeperezrojas/covid19-data/blob/master/csv/pcrs_region.csv).
 
 ## Tipos de gráficos
 
