@@ -22,6 +22,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - [#GraficoCovid018](#tasa-de-letalidad-sudam%C3%A9rica-graficocovid018)
 - [#GraficoCovid019](#chile---regi%C3%B3n-metropolitana-graficocovid019)
 - [#GraficoCovid020](#muertes-por-mill%C3%B3n-de-habitantes-sudam%C3%A9rica-graficocovid020)
+- [#GraficoCovid021](#10-pa%C3%ADses-con-m%C3%A1s-muertes-durante-la-%C3%BAltima-semana-graficocovid021)
 
 ## Gráficos
 
@@ -195,7 +196,8 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Universo:** 15 países por más muertes por COVID-19 durante la última semana
 - **Fuente:** Estadísticas oficiales de cada país
 - **Repositorio:** [Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE](https://github.com/CSSEGISandData/COVID-19)
-- **Publicación:** Cada noche, aproximadamente a la medianoche (horario de Santiago), una vez actualizados los datos de JHU
+- **Publicación:** ~~Cada noche, aproximadamente a la medianoche (horario de Santiago), una vez actualizados los datos de JHU~~
+- **Estado:** Reemplazado temporalmente por [#GraficoCovid021](#10-pa%C3%ADses-con-m%C3%A1s-muertes-durante-la-%C3%BAltima-semana-graficocovid021)
 
 ### Muertes, Sudamérica [[#GraficoCovid016](https://twitter.com/search?q=%23GraficoCovid016)]
 
@@ -300,6 +302,15 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
   - Colombia
   - Venezuela
   - Chile
+- **Fuente:** Estadísticas oficiales de cada país
+- **Repositorio:** [Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE](https://github.com/CSSEGISandData/COVID-19)
+- **Publicación:** Cada noche, aproximadamente a la medianoche (horario de Santiago), una vez actualizados los datos de JHU
+
+### 10 países con más muertes durante la última semana [[#GraficoCovid021](https://twitter.com/search?q=%23GraficoCovid021)]
+
+- **Tipo:** [Ultima semana (log) / total confirmados (log)](#ultima-semana-log--total-confirmados-log)
+- **Descripción:** Tendencia de la cantidad de muertes por COVID-19
+- **Universo:** 10 países por más muertes por COVID-19 durante la última semana
 - **Fuente:** Estadísticas oficiales de cada país
 - **Repositorio:** [Novel Coronavirus (COVID-19) Cases, provided by JHU CSSE](https://github.com/CSSEGISandData/COVID-19)
 - **Publicación:** Cada noche, aproximadamente a la medianoche (horario de Santiago), una vez actualizados los datos de JHU
