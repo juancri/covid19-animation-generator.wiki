@@ -22,7 +22,7 @@ Esto se debe al [cambio metodológico para el cálculo de muertes vinculadas a C
 
 ## ¿Por qué no está Ecuador todos los gráficos de Sudamérica? ¿Por qué Ecuador tiene cambios tan bruscos?
 
-Ecudor ha tenido algunos problemas en sus datos. Hay más información técnica [aquí](https://github.com/CSSEGISandData/COVID-19/issues/2502). Fue quitado durante algunas semanas, pero aparece nuevamente en los gráficos generados desde el Sábado 30/05/2020.
+Ecuador ha tenido algunos problemas en sus datos. Hay más información técnica [aquí](https://github.com/CSSEGISandData/COVID-19/issues/2502). Fue quitado durante algunas semanas, pero aparece nuevamente en los gráficos generados desde el Sábado 30/05/2020.
 
 ## ¿Por qué algunos gráficos no tienen fecha?
 
