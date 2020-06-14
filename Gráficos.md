@@ -160,6 +160,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
   - Argentina
   - Brasil
   - Bolivia
+  - Ecuador
   - Uruguay
   - Paraguay
   - Perú
@@ -208,6 +209,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
   - Argentina
   - Brasil
   - Bolivia
+  - Ecuador
   - Uruguay
   - Paraguay
   - Perú
@@ -270,6 +272,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
   - Argentina
   - Brasil
   - Bolivia
+  - Ecuador
   - Uruguay
   - Paraguay
   - Perú
@@ -297,6 +300,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
   - Argentina
   - Brasil
   - Bolivia
+  - Ecuador
   - Uruguay
   - Paraguay
   - Perú
