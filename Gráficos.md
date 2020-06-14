@@ -101,7 +101,9 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Tipo:** [lineal / fecha](#lineal--fecha)
 - **Descripción:** Tasa de exámenes PCR positivos sobre la cantidad total de exámenes informados. Se utiliza el promedio 7 días para suavizar la curva y apreciar mejor la tendencia.
 - **Universo:** Chile
-- **Fuente:** MINSAL
+- **Fuentes:**
+  - MINSAL
+  - [OMS](https://www.who.int/docs/default-source/coronaviruse/transcripts/who-audio-emergencies-coronavirus-press-conference-full-30mar2020.pdf?sfvrsn=6b68bc4a_2)
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
 - **Publicación:** Cada día, durante la mañana (horario de Santiago), una vez publicado el reporte del MINSAL
 
@@ -324,7 +326,9 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Tipo:** [lineal / fecha](#lineal--fecha)
 - **Descripción:** Tasa de exámenes PCR positivos sobre la cantidad total de exámenes informados. Se utiliza el promedio 7 días para suavizar la curva y apreciar mejor la tendencia.
 - **Universo:** Región Metropolitana, Chile
-- **Fuente:** MINSAL
+- **Fuentes:**
+  - MINSAL
+  - [OMS](https://www.who.int/docs/default-source/coronaviruse/transcripts/who-audio-emergencies-coronavirus-press-conference-full-30mar2020.pdf?sfvrsn=6b68bc4a_2)
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
 - **Publicación:** Cada día, durante la mañana (horario de Santiago), una vez publicado el reporte del MINSAL
 - **Notas:** Este gráfico tiene un salto desde el 01/06/2020 al 10/06/2020 debido a que la información no fue publicada en el reporte diario del MINSAL. [Fuente](https://github.com/jorgeperezrojas/covid19-data/blob/master/csv/pcrs_region.csv).
