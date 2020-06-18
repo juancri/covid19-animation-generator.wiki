@@ -12,9 +12,10 @@ Al final del título de cada gráfico publicado desde el 01/06/2020 puedes encon
 
 ## Lo importante es la letalidad
 
-- Puede ser a largo plazo. La tasa de letalidad actual sólo habla bien del sistema sanitario chileno pero, si este llega a estar sobrepasado, la tasa se dispararía. 
+- Puede ser a largo plazo. La letalidad baja habla bien del sistema de salud pero, a medida que su capacidad es sobrepasada, la letalidad se dispara. 
 - Hay algunos cuestionamientos a la forma en que Chile ha atribuido la causal de COVID-19 a cada muerte.
 - Desde el 5 de junio, se publica [esta animación de la letalidad en Sudamérica](https://github.com/juancri/covid19-animation-generator/wiki/Gr%C3%A1ficos#tasa-de-mortalidad-sudam%C3%A9rica-graficocovid018)
+- También se publica [esta animación de mortalidad (muertes / millón de habitantes)](https://github.com/juancri/covid19-animation-generator/wiki/Gr%C3%A1ficos#muertes-por-mill%C3%B3n-de-habitantes-sudam%C3%A9rica-graficocovid020)
 
 ## ¿Por qué en algunos gráficos la curva de Chile tiene saltos o tiene una línea punteada?
 
