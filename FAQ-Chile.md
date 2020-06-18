@@ -21,6 +21,8 @@ Al final del título de cada gráfico publicado desde el 01/06/2020 puedes encon
 
 Esto se debe al [cambio metodológico para el cálculo de muertes vinculadas a COVID-19](https://www.biobiochile.cl/noticias/nacional/chile/2020/06/08/guia-definitiva-evitar-contagiarte-covid-19.shtml). La línea punteada o los saltos permiten identificar el cambio de estrategia (entre el 06/06/2020 y el 08/06/2020, dependiendo del gráfico).
 
+En otros gráficos, también se utiliza la línea punteada para demarcar momentos en el que los datos no estuvieron disponibles. Por ejemplo, puedes ver [este gráfico de tasa de tests PCR positivos en la Región Metropolitana](https://github.com/juancri/covid19-animation-generator/wiki/Gr%C3%A1ficos#tasa-de-positivos-tests-pcr-regi%C3%B3n-metropolitana-chile-graficocovid022).
+
 ## ¿Por qué no está Ecuador todos los gráficos de Sudamérica? ¿Por qué Ecuador tiene cambios tan bruscos?
 
 Ecuador ha tenido algunos problemas en sus datos. Hay más información técnica [aquí](https://github.com/CSSEGISandData/COVID-19/issues/2502). Fue quitado durante algunas semanas, pero aparece nuevamente en los gráficos generados desde el Sábado 30/05/2020.
