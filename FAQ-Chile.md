@@ -17,6 +17,10 @@ Al final del título de cada gráfico publicado desde el 01/06/2020 puedes encon
 - Desde el 5 de junio, se publica [esta animación de la letalidad en Sudamérica](https://github.com/juancri/covid19-animation-generator/wiki/Gr%C3%A1ficos#tasa-de-mortalidad-sudam%C3%A9rica-graficocovid018)
 - También se publica [esta animación de mortalidad (muertes / millón de habitantes)](https://github.com/juancri/covid19-animation-generator/wiki/Gr%C3%A1ficos#muertes-por-mill%C3%B3n-de-habitantes-sudam%C3%A9rica-graficocovid020)
 
+## ¿Por qué ya no se publica el gráfico de positividad en la Región Metropolitana?
+
+La información publicada por el MINSAL a nivel regional corresponde a la cantidad de PCRs procesados en los laboratorios de cada región y no necesariamente corresponden a la misma cantidad de pacientes. Durante algún tiempo, cuando la Región Metropolitana representaba la mayor cantidad de casos, se utilizó la positividad de los laboratorios de la región, sin embargo, al estar actualmente procesándose muestras de otras regiones, no es posible realizar este cálculo.
+
 ## ¿Por qué en algunos gráficos la curva de Chile tiene saltos o tiene una línea punteada?
 
 Esto se debe al [cambio metodológico para el cálculo de muertes vinculadas a COVID-19](https://www.biobiochile.cl/noticias/nacional/chile/2020/06/08/guia-definitiva-evitar-contagiarte-covid-19.shtml). La línea punteada o los saltos permiten identificar el cambio de estrategia (entre el 06/06/2020 y el 08/06/2020, dependiendo del gráfico).
