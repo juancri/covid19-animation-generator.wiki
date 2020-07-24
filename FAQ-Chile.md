@@ -5,6 +5,7 @@ Los gráficos son generados utilizando datos de estos repositorios:
 - MINSAL: [repo de Jorge Pérez](https://github.com/jorgeperezrojas/covid19-data)
 - Encuesta SOCHIMI: [planilla Jorge Pérez](https://docs.google.com/spreadsheets/d/1mLx2L8nMaRZu0Sy4lyFniDewl6jDcgnxB_d0lHG-boc/edit#gid=267863881)
 - [Repositorio de John Hopkins University - Center for Systems Science and Engineering](https://github.com/CSSEGISandData/COVID-19). 
+- Cuarentenas: [Planilla de Domingo Moreno](https://docs.google.com/spreadsheets/d/1IjirW9zoW5H-x8AnQcQaKXZXiS1tCuTs0PxSkNxYE0g/edit#gid=0)
 
 ## ¿Cómo se interpreta cada gráfico?
 
