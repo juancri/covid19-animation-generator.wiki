@@ -24,6 +24,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - [#GraficoCovid020](#muertes-por-mill%C3%B3n-de-habitantes-sudam%C3%A9rica-graficocovid020)
 - [#GraficoCovid021](#10-pa%C3%ADses-con-m%C3%A1s-muertes-durante-la-%C3%BAltima-semana-graficocovid021)
 - [#GraficoCovid022](#tasa-de-positivos-tests-pcr-regi%C3%B3n-metropolitana-chile-graficocovid022)
+- [#GraficoCovid025](#tasa-de-positivos-tests-pcr-regi%C3%B3n-metropolitana-chile-graficocovid022)
 
 ## Gráficos
 
@@ -39,7 +40,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 ### Chile [[#GraficoCovid002](https://twitter.com/search?q=%23GraficoCovid002)]
 
 - **Tipo:** [Ultima semana (log) / total confirmados (log)](#ultima-semana-log--total-confirmados-log)
-- **Descripción:** Tendencia de la tasa de contagio de COVID-19 para cada Chile
+- **Descripción:** Tendencia de la tasa de contagio de COVID-19 para Chile
 - **Universo:** Chile
 - **Fuente:** MINSAL
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
@@ -332,6 +333,15 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
 - **Publicación:** ~~Cada día, durante la mañana (horario de Santiago), una vez publicado el reporte del MINSAL~~ No publicado actualmente. Más detalles [aquí](./FAQ-Chile#por-qu%C3%A9-ya-no-se-publica-el-gr%C3%A1fico-de-positividad-en-la-regi%C3%B3n-metropolitana)
 - **Notas:** Este gráfico tiene un salto desde el 01/06/2020 al 10/06/2020 debido a que la información no fue publicada en el reporte diario del MINSAL. [Fuente](https://github.com/jorgeperezrojas/covid19-data/blob/master/csv/pcrs_region.csv).
+
+### Chile [[#GraficoCovid025](https://twitter.com/search?q=%23GraficoCovid025)]
+
+- **Tipo:** [lineal / fecha](#lineal--fecha)
+- **Descripción:** Tendencia de la tasa de contagio de COVID-19 para Chile (lineal)
+- **Universo:** Chile
+- **Fuente:** MINSAL
+- **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
+- **Publicación:** Cada día
 
 ## Tipos de gráficos
 
