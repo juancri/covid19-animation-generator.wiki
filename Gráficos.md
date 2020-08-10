@@ -24,7 +24,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - [#GraficoCovid020](#muertes-por-mill%C3%B3n-de-habitantes-sudam%C3%A9rica-graficocovid020)
 - [#GraficoCovid021](#10-pa%C3%ADses-con-m%C3%A1s-muertes-durante-la-%C3%BAltima-semana-graficocovid021)
 - [#GraficoCovid022](#tasa-de-positivos-tests-pcr-regi%C3%B3n-metropolitana-chile-graficocovid022)
-- [#GraficoCovid025](#tasa-de-positivos-tests-pcr-regi%C3%B3n-metropolitana-chile-graficocovid022)
+- [#GraficoCovid025](#chile-graficocovid025)
 
 ## Gráficos
 
