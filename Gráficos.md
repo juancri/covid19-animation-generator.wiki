@@ -343,6 +343,15 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
 - **Publicación:** Cada día
 
+### Chile (Regiones) [[#GraficoCovid030](https://twitter.com/search?q=%23GraficoCovid030)]
+
+- **Tipo:** [lineal / fecha](#lineal--fecha)
+- **Descripción:** Tendencia de la tasa de contagio de COVID-19 para cada una de las regiones de Chile
+- **Universo:** Regiones de Chile
+- **Fuente:** MINSAL
+- **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
+- **Publicación:** Cada día
+
 ## Tipos de gráficos
 
 ### Ultima semana (log) / total confirmados (log)
