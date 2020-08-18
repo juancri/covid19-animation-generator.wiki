@@ -34,7 +34,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Descripción:** Tendencia de la tasa de contagio de COVID-19 para cada una de las regiones de Chile
 - **Universo:** Regiones de Chile
 - **Fuente:** MINSAL
-- **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
+- **Repositorio:** ~~[Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)~~ [Datos-COVID19 por @MinCiencia](https://github.com/MinCiencia/Datos-COVID19)
 - **Publicación:** Cada día
 
 ### Chile [[#GraficoCovid002](https://twitter.com/search?q=%23GraficoCovid002)]
@@ -43,7 +43,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Descripción:** Tendencia de la tasa de contagio de COVID-19 para Chile
 - **Universo:** Chile
 - **Fuente:** MINSAL
-- **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
+- **Repositorio:** ~~[Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)~~ [Datos-COVID19 por @MinCiencia](https://github.com/MinCiencia/Datos-COVID19)
 - **Publicación:** Cada día
 
 ### Chile - Regiones Norte [[#GraficoCovid003](https://twitter.com/search?q=%23GraficoCovid003)]
@@ -57,7 +57,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
   - Atacama
   - Coquimbo
 - **Fuente:** MINSAL
-- **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
+- **Repositorio:** ~~[Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)~~ [Datos-COVID19 por @MinCiencia](https://github.com/MinCiencia/Datos-COVID19)
 - **Publicación:** Cada día
 
 ### Chile - Regiones Centro [[#GraficoCovid004](https://twitter.com/search?q=%23GraficoCovid004)]
@@ -71,7 +71,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
   - Ñuble
   - Biobío
 - **Fuente:** MINSAL
-- **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
+- **Repositorio:** ~~[Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)~~ [Datos-COVID19 por @MinCiencia](https://github.com/MinCiencia/Datos-COVID19)
 - **Publicación:** Cada día
 
 ### Chile - Regiones Sur [[#GraficoCovid005](https://twitter.com/search?q=%23GraficoCovid005)]
@@ -85,7 +85,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
   - Aysén
   - Magallanes
 - **Fuente:** MINSAL
-- **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
+- **Repositorio:** ~~[Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)~~ [Datos-COVID19 por @MinCiencia](https://github.com/MinCiencia/Datos-COVID19)
 - **Publicación:** Cada día
 
 ### Uso de camas Unidad Paciente Crítico (porcentaje), Chile [[#GraficoCovid006](https://twitter.com/search?q=%23GraficoCovid006)]
