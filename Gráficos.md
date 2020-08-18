@@ -132,7 +132,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Descripción:** Muertes diarias atribuidas a COVID-19. Se utiliza el promedio 7 días para suavizar la curva y apreciar mejor la tendencia.
 - **Universo:** Chile
 - **Fuente:** MINSAL
-- **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
+- **Repositorio:** ~~[Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)~~ [Datos-COVID19 por @MinCiencia](https://github.com/MinCiencia/Datos-COVID19)
 - **Publicación:** Cada día
 
 ### Chile y otros [[#GraficoCovid011](https://twitter.com/search?q=%23GraficoCovid011)]
