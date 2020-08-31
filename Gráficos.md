@@ -35,7 +35,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Universo:** Regiones de Chile
 - **Fuente:** MINSAL
 - **Repositorio:** ~~[Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)~~ [Datos-COVID19 por @MinCiencia](https://github.com/MinCiencia/Datos-COVID19)
-- **Publicación:** Cada día
+- **Publicación:** Miércoles, viernes y domingo
 
 ### Chile [[#GraficoCovid002](https://twitter.com/search?q=%23GraficoCovid002)]
 
@@ -44,7 +44,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Universo:** Chile
 - **Fuente:** MINSAL
 - **Repositorio:** ~~[Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)~~ [Datos-COVID19 por @MinCiencia](https://github.com/MinCiencia/Datos-COVID19)
-- **Publicación:** Cada día
+- **Publicación:** Miércoles, viernes y domingo
 
 ### Chile - Regiones Norte [[#GraficoCovid003](https://twitter.com/search?q=%23GraficoCovid003)]
 
@@ -58,7 +58,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
   - Coquimbo
 - **Fuente:** MINSAL
 - **Repositorio:** ~~[Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)~~ [Datos-COVID19 por @MinCiencia](https://github.com/MinCiencia/Datos-COVID19)
-- **Publicación:** Cada día
+- **Publicación:** Miércoles, viernes y domingo
 
 ### Chile - Regiones Centro [[#GraficoCovid004](https://twitter.com/search?q=%23GraficoCovid004)]
 
@@ -72,7 +72,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
   - Biobío
 - **Fuente:** MINSAL
 - **Repositorio:** ~~[Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)~~ [Datos-COVID19 por @MinCiencia](https://github.com/MinCiencia/Datos-COVID19)
-- **Publicación:** Cada día
+- **Publicación:** Miércoles, viernes y domingo
 
 ### Chile - Regiones Sur [[#GraficoCovid005](https://twitter.com/search?q=%23GraficoCovid005)]
 
@@ -86,7 +86,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
   - Magallanes
 - **Fuente:** MINSAL
 - **Repositorio:** ~~[Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)~~ [Datos-COVID19 por @MinCiencia](https://github.com/MinCiencia/Datos-COVID19)
-- **Publicación:** Cada día
+- **Publicación:** Miércoles, viernes y domingo
 
 ### Uso de camas Unidad Paciente Crítico (porcentaje), Chile [[#GraficoCovid006](https://twitter.com/search?q=%23GraficoCovid006)]
 
@@ -95,7 +95,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Universo:** Chile
 - **Fuente:** Encuesta SOCHIMI
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
-- **Publicación:** Cada día
+- **Publicación:** Miércoles, viernes y domingo
 
 ### Tasa de positivos tests PCR, Chile [[#GraficoCovid007](https://twitter.com/search?q=%23GraficoCovid007)]
 
@@ -106,7 +106,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
   - MINSAL
   - [OMS](https://www.who.int/docs/default-source/coronaviruse/transcripts/who-audio-emergencies-coronavirus-press-conference-full-30mar2020.pdf?sfvrsn=6b68bc4a_2)
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
-- **Publicación:** Cada día
+- **Publicación:** Miércoles, viernes y domingo
 
 ### Tests PCR, Chile [[#GraficoCovid008](https://twitter.com/search?q=%23GraficoCovid008)]
 
@@ -115,7 +115,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Universo:** Chile
 - **Fuente:** MINSAL
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
-- **Publicación:** Cada día
+- **Publicación:** Miércoles, viernes y domingo
 
 ### Pacientes en UCI con COVID-19, Chile [[#GraficoCovid009](https://twitter.com/search?q=%23GraficoCovid009)]
 
@@ -124,7 +124,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Universo:** Chile
 - **Fuente:** MINSAL
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
-- **Publicación:** Cada día
+- **Publicación:** Miércoles, viernes y domingo
 
 ### Muertes diarias por COVID-19, Chile [[#GraficoCovid010](https://twitter.com/search?q=%23GraficoCovid010)]
 
@@ -133,7 +133,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Universo:** Chile
 - **Fuente:** MINSAL
 - **Repositorio:** ~~[Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)~~ [Datos-COVID19 por @MinCiencia](https://github.com/MinCiencia/Datos-COVID19)
-- **Publicación:** Cada día
+- **Publicación:** Miércoles, viernes y domingo
 
 ### Chile y otros [[#GraficoCovid011](https://twitter.com/search?q=%23GraficoCovid011)]
 
@@ -292,7 +292,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Universo:** Región Metropolitana
 - **Fuente:** MINSAL
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
-- **Publicación:** Cada día
+- **Publicación:** Miércoles, viernes y domingo
 
 ### Muertes por millón de habitantes, Sudamérica [[#GraficoCovid020](https://twitter.com/search?q=%23GraficoCovid020)]
 
@@ -341,7 +341,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Universo:** Chile
 - **Fuente:** MINSAL
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
-- **Publicación:** Cada día
+- **Publicación:** Miércoles, viernes y domingo
 
 ### Chile (Regiones) [[#GraficoCovid030](https://twitter.com/search?q=%23GraficoCovid030)]
 
@@ -350,7 +350,7 @@ Cada uno de los gráficos utiliza parámetros específicos que cumplen la funci�
 - **Universo:** Regiones de Chile
 - **Fuente:** MINSAL
 - **Repositorio:** [Datos covid19 en Chile por @jorgeperezrojas](https://github.com/jorgeperezrojas/covid19-data)
-- **Publicación:** Cada día
+- **Publicación:** Miércoles, viernes y domingo
 
 ## Tipos de gráficos
 
