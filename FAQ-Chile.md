@@ -57,7 +57,11 @@ No. Lamentablemente, esa métrica no es muy confiable ya que en Chile no se real
 
 ## ¿En qué redes sociales están los videos?
 
-Puedes verlos en [Twitter](https://twitter.com/covid19statsvid), [Instagram](https://www.instagram.com/covid19statsvideos/) y [Facebook](https://www.facebook.com/covid19statsvideos/).
+Puedes verlos en:
+
+- [Twitter](https://twitter.com/covid19statsvid)
+- [Instagram](https://www.instagram.com/covid19statsvideos/)
+- [Facebook](https://www.facebook.com/covid19statsvideos/)
 
 ## ¿Cómo bajo un video?
 
@@ -81,7 +85,7 @@ Puedes dejar tu sugerencia [aquí](https://forms.gle/1dBb1crrJPqxjNha7). **Por f
 
 ## ¿Por qué las animaciones de comunas no se publican todos los días?
 
-Estas animaciones están basadas en los datos del reporte epidemiológico publicado por el MINSAL dos veces por semana. Generalmente, publico gráficos de comunas durante las 24 horas siguientes a la publicación del informe.
+~~Estas animaciones están basadas en los datos del reporte epidemiológico publicado por el MINSAL dos veces por semana. Generalmente, publico gráficos de comunas durante las 24 horas siguientes a la publicación del informe.~~ Ya no publicamos videos todos los días. Estamos intentando publicar gráficos una vez por semana, pero dependemos de las fuentes de datos que han cambiado durante los últimos meses.
 
 ## ¿Con qué software haces las gráficas?
 
