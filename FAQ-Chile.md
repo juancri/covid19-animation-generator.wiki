@@ -2,7 +2,9 @@
 
 Los gráficos son generados utilizando datos de estos repositorios:
 
-- MINSAL: [repo del Ministerio de Ciencia](https://github.com/MinCiencia/Datos-COVID19)
+- MINSAL:
+  - [Datos-COVID19: repo del Ministerio de Ciencia](https://github.com/MinCiencia/Datos-COVID19)
+  - [covid19-vaccination: repo de JC Olivares](https://github.com/juancri/covid19-vaccination)
 - [Repositorio de John Hopkins University - Center for Systems Science and Engineering](https://github.com/CSSEGISandData/COVID-19). 
 
 ### Fuentes antiguas
